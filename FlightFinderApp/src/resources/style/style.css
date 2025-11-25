@@ -1,0 +1,6 @@
+.root-background {
+    -fx-background-image: url("background_image.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
